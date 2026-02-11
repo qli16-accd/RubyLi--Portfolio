@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ruby Li — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="site-title">Ruby Li</div>
+      <nav class="nav">
+        <a href="display-design.html">Display Design</a>
+        <a href="mdp.html">Media Design</a>
+        <a href="other.html">Other</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="wrap">
+
+    <section class="hero">
+      <h1>Selected Works</h1>
+      <p>
+        A selection of projects spanning display design, media design,
+        and independent explorations. Focused on spatial experience,
+        systems, and material thinking.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="grid">
+
+        <a class="card" href="display-design.html">
+          <div class="thumb"></div>
+          <div class="meta">
+            <h3>Display Design</h3>
+            <p>Exhibition, spatial narrative, and public-facing installations.</p>
+          </div>
+        </a>
+
+        <a class="card" href="mdp.html">
+          <div class="thumb"></div>
+          <div class="meta">
+            <h3>Media Design (MDP)</h3>
+            <p>Research-driven systems, cultural inquiry, and creative technology.</p>
+          </div>
+        </a>
+
+        <a class="card" href="other.html">
+          <div class="thumb"></div>
+          <div class="meta">
+            <h3>Other Works</h3>
+            <p>Ceramics, photography, and small personal experiments.</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Ruby Li
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

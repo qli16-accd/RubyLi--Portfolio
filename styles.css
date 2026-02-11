@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap');
+
+:root{
+  --bg:#ffffff;
+  --fg:#111111;
+  --muted:#6b6b6b;
+  --line:#eaeaea;
+  --max: 1080px;
+}
+
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; }
+
+body{
+  background:var(--bg);
+  color:var(--fg);
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height:1.6;
+}
+
+/* ---------- Top Navigation ---------- */
+.topbar{
+  border-bottom:1px solid var(--line);
+  background:#fff;
+}
+
+.topbar-inner{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:18px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.site-title{
+  font-family:'Playfair Display', serif;
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:0.02em;
+}
+
+.nav{
+  display:flex;
+  gap:22px;
+  font-size:14px;
+}
+
+.nav a{
+  color:var(--fg);
+  text-decoration:none;
+}
+
+.nav a:hover{
+  text-decoration:underline;
+}
+
+/* ---------- Page Layout ---------- */
+.wrap{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:40px 24px 80px;
+}
+
+.hero{
+  margin-top:40px;
+  max-width:65ch;
+}
+
+.hero h1{
+  font-family:'Playfair Display', serif;
+  font-size:36px;
+  font-weight:400;
+  margin:0 0 14px;
+}
+
+.hero p{
+  color:var(--muted);
+  font-size:16px;
+}
+
+/* ---------- Grid ---------- */
+.section{
+  margin-top:70px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap:18px;
+}
+
+.card{
+  grid-column: span 4;
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+  background:#fff;
+}
+
+.card:hover{
+  border-color:#cfcfcf;
+}
+
+.thumb{
+  aspect-ratio: 4 / 3;
+  background:#f3f3f3;
+}
+
+.meta{
+  padding:14px 16px 18px;
+}
+
+.meta h3{
+  font-family:'Playfair Display', serif;
+  font-size:18px;
+  font-weight:400;
+  margin:0 0 6px;
+}
+
+.meta p{
+  margin:0;
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* ---------- Footer ---------- */
+footer{
+  margin-top:100px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px){
+  .card{ grid-column: span 12; }
+  .hero h1{ font-size:28px; }
+}
