@@ -4,73 +4,97 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ruby Li — Portfolio</title>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
 
-  <!-- Top Navigation -->
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS (IMPORTANT: index.html is in /portfolio, so go up one level) -->
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+  <div class="cursor-dot" id="cursorRing" aria-hidden="true"></div>
+
   <div class="topbar">
     <div class="topbar-inner">
-      <div class="site-title">Ruby Li</div>
-      <nav class="nav">
+      <div class="site-title"><span class="site-dot"></span>Ruby Li</div>
+      <nav class="nav" aria-label="Primary">
+        <!-- Pages are in the SAME /portfolio folder, so these links do NOT need ../ -->
         <a href="display-design.html">Display Design</a>
         <a href="mdp.html">Media Design</a>
         <a href="other.html">Other</a>
+        <a href="about.html">About</a>
       </nav>
     </div>
   </div>
 
-  <!-- Main Content -->
-  <main class="wrap">
+  <main>
+    <section class="about">
+      <div class="about-text">
+        <h2>About</h2>
+        <p>
+          I am a designer working across spatial, media, and research-driven practices.
+          I received my undergraduate training in <strong><span class="hl-accent">Art and Technology (Display Design)</span></strong> at
+          <span class="hl-accent">Tsinghua University</span>, focusing on exhibition, spatial narrative,
+          and public-facing installations.
+        </p>
+        <p>
+          I am currently a graduate student in the <strong><span class="hl-accent">Media Design Practices (MDP)</span></strong>
+          program at <span class="hl-accent">ArtCenter College of Design</span>, where my work explores systems,
+          cultural research, and experimental forms of representation.
+        </p>
+      </div>
 
-    <section class="hero">
-      <h1>Selected Works</h1>
-      <p>
-        A selection of projects spanning display design, media design,
-        and independent explorations. Focused on spatial experience,
-        systems, and material thinking.
-      </p>
-    </section>
-
-    <section class="section">
-      <div class="grid">
-
-        <a class="card" href="display-design.html">
-          <div class="thumb"></div>
-          <div class="meta">
-            <h3>Display Design</h3>
-            <p>Exhibition, spatial narrative, and public-facing installations.</p>
-          </div>
-        </a>
-
-        <a class="card" href="mdp.html">
-          <div class="thumb"></div>
-          <div class="meta">
-            <h3>Media Design (MDP)</h3>
-            <p>Research-driven systems, cultural inquiry, and creative technology.</p>
-          </div>
-        </a>
-
-        <a class="card" href="other.html">
-          <div class="thumb"></div>
-          <div class="meta">
-            <h3>Other Works</h3>
-            <p>Ceramics, photography, and small personal experiments.</p>
-          </div>
-        </a>
-
+      <div class="about-photo">
+        <!-- IMPORTANT: assets are in root /assets -->
+        <img src="../assets/portrait.jpg" alt="Portrait of Ruby Li" />
       </div>
     </section>
 
-    <footer>
-      © <span id="y"></span> Ruby Li
-    </footer>
+    <section class="hero">
+      <h1>Selected Works</h1>
+    </section>
 
+    <section class="section">
+      <div class="rows">
+        <a class="row" href="display-design.html">
+          <div class="row-meta">
+            <h3><span class="slash">/</span>Display Design</h3>
+            <p>Exhibition, spatial narrative, and public-facing installations.</p>
+          </div>
+          <div class="row-thumb" aria-hidden="true">
+            <!-- <img src="../assets/covers/display.jpg" alt="" /> -->
+          </div>
+        </a>
+
+        <a class="row" href="mdp.html">
+          <div class="row-meta">
+            <h3><span class="slash">/</span>Media Design (MDP)</h3>
+            <p>Research-driven systems, cultural inquiry, and creative technology.</p>
+          </div>
+          <div class="row-thumb" aria-hidden="true">
+            <!-- <img src="../assets/covers/mdp.jpg" alt="" /> -->
+          </div>
+        </a>
+
+        <a class="row" href="other.html">
+          <div class="row-meta">
+            <h3><span class="slash">/</span>Other Works</h3>
+            <p>Ceramics, photography, and small personal experiments.</p>
+          </div>
+          <div class="row-thumb" aria-hidden="true">
+            <!-- <img src="../assets/covers/other.jpg" alt="" /> -->
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer>© <span id="y"></span> Ruby Li</footer>
   </main>
 
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
-
+  <!-- JS (IMPORTANT: go up one level) -->
+  <script src="../js/main.js" defer></script>
 </body>
 </html>
